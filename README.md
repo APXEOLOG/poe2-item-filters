@@ -24,6 +24,10 @@ You need ItemHighlight 0.7.0 or newer.
 - Point at an item to see why it is marked.
 - Orb hints are rules like all others. To get only the prices, switch off the "orbs" group in the **Rules** tab.
 
+## Make your own
+
+[Writing a filter](https://github.com/APXEOLOG/GameHelper2-ItemHighlight/blob/main/docs/FILTERS.md) describes the format, with examples and lists of ids. It also works as instructions for an AI assistant. Any https link to a file works, so you don't need this repository for it.
+
 Prices are estimates from trade listings and go out of date quickly. Check an expensive item yourself before you sell it.
 
 The rules are generated, so please open an issue instead of editing the files.
